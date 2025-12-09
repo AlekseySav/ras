@@ -1,0 +1,3 @@
+[submodule "dependencies/x86reference"]
+	path = dependencies/x86reference
+	url = https://github.com/mazegen/x86reference.git
